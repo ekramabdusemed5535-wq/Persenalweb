@@ -1,0 +1,199 @@
+
+.loader-page{
+  position:fixed;
+  inset:0;
+  background:#0f172a;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  z-index:9999;
+}
+
+.load{
+  font-size:2rem;
+  animation: blink 1.5s infinite;
+}
+
+@keyframes blink{
+  0%{opacity:.3}
+  50%{opacity:1}
+  100%{opacity:.3}
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f4efef;
+    color: rgb(235, 150, 23);
+}
+
+header{
+    background-color: rgb(235, 150, 23);
+    color: #f4efef;
+    padding: 1rem 0;
+    top: 0;
+    z-index: 1000;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    width:100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.logo{
+    font-size: 1.5rem;
+    font-weight:bold ;
+}
+.nav-links{
+    list-style: none;
+    display:flex ;
+    gap: 20px;
+}
+.nav-links a{
+    color:#f4efef;
+    text-decoration: none;
+    font-weight: bold;
+}
+.nav-links a:hover{
+    color: rgb(255, 0, 128);
+}
+/*home css*/
+.Home-content
+{
+    padding:50px 20px;
+    text-align:center;
+    background:cornsilk;
+    
+    
+}
+.Home-content h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    
+}
+.Home-content p{
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    font-size: x-large;
+}
+
+
+/*about css*/
+
+
+.About-content{
+    padding: 50px 20px;
+    text-align: center;
+    background: cornsilk;
+}
+.About-content h2{
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+.About-content p{
+    max-width: 800px;
+    margin: 0 auto; 
+    font-size: x-large;
+}
+
+
+/*hooby css*/
+
+.Hobby-content{
+    padding: 50px 20px;
+    text-align: center;
+    background: cornsilk;
+}
+.Hobby-content h2{
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+.Hobby-content p{
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: x-large;
+}
+
+
+/*favorite css*/
+
+.Favorite-content{
+    padding: 50px 20px;
+    text-align: center;
+    background: cornsilk;
+}
+.Favorite-content h2{ 
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+.Favorite-content p{
+    max-width: 800px;
+    margin: 5px auto;
+    font-size: x-large;
+}
+.Favorite-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    gap: 10px;
+    max-width: 1200px;
+    margin: 0,auto;
+}
+.Favorite-card{
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,1);
+    text-align:center ;
+}
+.Favorite-card img{
+width: 100%;
+border-radius: 10px ;
+
+}
+
+/*feedback css*/
+
+.feedback-content{
+    padding: 50px 20px;
+    background-color:#fff ;
+}
+.feedback-content h2{ 
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+#feedback-form{
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+#feedback-form input,
+#feedback-form textarea{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+#feedback-form button{
+    background-color:blueviolet ;
+    color: #fff;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+#feedback-form button:hover{
+    background-color:blue;
+}
+/*footer css*/
+footer{
+    background-color: black;
+    color: cornsilk;
+    text-align: center;
+    padding: 20px;
+}
